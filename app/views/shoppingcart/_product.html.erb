@@ -16,10 +16,18 @@
             </dl>
         </div>
 
-        -<div class="card-footer">
+        <div class="card-footer">
+            <%= link_to add_cart_path(product["id"], format: :js),
+            class: "btn btn-danger w-100",
+            data: { turbo: "false" },
+            remote: true do %>
             <span class="bi bi-cart4"></span>
-            Add to Shooping Cart
+            Add to Shopping Cart
+            <% end %>
         </div>
+
+
+
     </div>
 
 <% end %>

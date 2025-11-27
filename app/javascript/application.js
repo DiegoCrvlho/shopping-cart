@@ -2,7 +2,7 @@
 
 import "@hotwired/turbo-rails";
 import "controllers";
-// import $ from "jquery";
+//= require rails-ujs
 
 $(document).on("turbo:load", function (e) {
   changeCategory();

@@ -14,4 +14,6 @@ Rails.application.routes.draw do
   #
   get "/shoppingcart/index" => "shoppingcart#index"
   get "/shoppingcart/product_list" => "shoppingcart#product_list"
+
+  get "/shoppingcart/add_cart/:product_id" => "shoppingcart#add_cart", as: :add_cart
 end
